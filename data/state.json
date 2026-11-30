@@ -33,7 +33,8 @@
     "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
     "https://arxiv.org/abs/2611.28940v1",
     "https://huggingface.co/blog/video-trainium3",
-    "https://arxiv.org/abs/2611.31833v1"
+    "https://arxiv.org/abs/2611.31833v1",
+    "https://arxiv.org/abs/2611.34930v1"
   ],
   "article_cache": [
     {
@@ -3381,5 +3382,5 @@
       "priority": 7
     }
   ],
-  "last_successful_run": "2026-11-29T16:17:02.699374+00:00"
+  "last_successful_run": "2026-11-30T00:43:56.798326+00:00"
 }
