@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-03 — How agents are reshaping software engineering](daily/2026/12/2026-12-03-how-agents-are-reshaping-software-engineering.md)
 - [2026-12-02 — Netomi unlocks the agentic web for the enterprise](daily/2026/12/2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise.md)
 - [2026-12-01 — Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](daily/2026/12/2026-12-01-introducing-the-amazon-bedrock-trusted-access-api-with-enterprise-frontier.md)
 - [2026-11-30 — A gene informed benchmark for BioScoring of pathology foundation models](daily/2026/11/2026-11-30-a-gene-informed-benchmark-for-bioscoring-of-pathology-foundation-models.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-06 — Peeling the Matryoshka: Extracting Ontological Structure from Retrieval Embeddings](daily/2026/11/2026-11-06-peeling-the-matryoshka-extracting-ontological-structure-from-retrieval.md)
 - [2026-11-05 — Speeding up planning decisions with AI](daily/2026/11/2026-11-05-speeding-up-planning-decisions-with-ai.md)
 - [2026-11-04 — Agentic cheminformatics with Google Antigravity](daily/2026/11/2026-11-04-agentic-cheminformatics-with-google-antigravity.md)
-- [2026-11-03 — How MoEngage turned over 400 APIs into agent tools with AgentCore Gateway](daily/2026/11/2026-11-03-how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
