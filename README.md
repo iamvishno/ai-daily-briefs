@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-05 — ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](daily/2026/12/2026-12-05-controlearth-controllable-ultra-high-resolution-image-generation-for-earth.md)
 - [2026-12-04 — GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](daily/2026/12/2026-12-04-glance-global-local-alignment-of-neural-and-contextual-embeddings-for-brain.md)
 - [2026-12-03 — How agents are reshaping software engineering](daily/2026/12/2026-12-03-how-agents-are-reshaping-software-engineering.md)
 - [2026-12-02 — Netomi unlocks the agentic web for the enterprise](daily/2026/12/2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-08 — Use decision models with Amazon Bedrock AgentCore Evaluations](daily/2026/11/2026-11-08-use-decision-models-with-amazon-bedrock-agentcore-evaluations.md)
 - [2026-11-07 — Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs](daily/2026/11/2026-11-07-speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus.md)
 - [2026-11-06 — Peeling the Matryoshka: Extracting Ontological Structure from Retrieval Embeddings](daily/2026/11/2026-11-06-peeling-the-matryoshka-extracting-ontological-structure-from-retrieval.md)
-- [2026-11-05 — Speeding up planning decisions with AI](daily/2026/11/2026-11-05-speeding-up-planning-decisions-with-ai.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
