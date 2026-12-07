@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-07 — Forgotten, or just hidden? Stress testing how AI models unlearn](daily/2026/12/2026-12-07-forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn.md)
 - [2026-12-06 — Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](daily/2026/12/2026-12-06-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated.md)
 - [2026-12-05 — ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](daily/2026/12/2026-12-05-controlearth-controllable-ultra-high-resolution-image-generation-for-earth.md)
 - [2026-12-04 — GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](daily/2026/12/2026-12-04-glance-global-local-alignment-of-neural-and-contextual-embeddings-for-brain.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-10 — Control Room: A central system to track and stop model workloads across our research infrastructure](daily/2026/11/2026-11-10-control-room-a-central-system-to-track-and-stop-model-workloads-across-our.md)
 - [2026-11-09 — Franklin Templeton uses OpenAI to support investment research](daily/2026/11/2026-11-09-franklin-templeton-uses-openai-to-support-investment-research.md)
 - [2026-11-08 — Use decision models with Amazon Bedrock AgentCore Evaluations](daily/2026/11/2026-11-08-use-decision-models-with-amazon-bedrock-agentcore-evaluations.md)
-- [2026-11-07 — Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs](daily/2026/11/2026-11-07-speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus

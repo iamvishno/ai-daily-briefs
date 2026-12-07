@@ -40,7 +40,8 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "https://arxiv.org/abs/2612.06225v1",
     "https://arxiv.org/abs/2612.06315v1",
-    "https://huggingface.co/blog/allenai/dr-tulu2"
+    "https://huggingface.co/blog/allenai/dr-tulu2",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
   ],
   "article_cache": [
     {
@@ -3430,5 +3431,5 @@
       "priority": 7
     }
   ],
-  "last_successful_run": "2026-12-06T00:32:18.462692+00:00"
+  "last_successful_run": "2026-12-07T00:36:07.274563+00:00"
 }
