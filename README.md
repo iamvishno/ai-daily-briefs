@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-08 — Private vulnerability reporting is reshaping open source security on GitHub](daily/2026/12/2026-12-08-private-vulnerability-reporting-is-reshaping-open-source-security-on-github.md)
 - [2026-12-07 — Forgotten, or just hidden? Stress testing how AI models unlearn](daily/2026/12/2026-12-07-forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn.md)
 - [2026-12-06 — Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](daily/2026/12/2026-12-06-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated.md)
 - [2026-12-05 — ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](daily/2026/12/2026-12-05-controlearth-controllable-ultra-high-resolution-image-generation-for-earth.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-11 — CodeRabbit scales agentic software development and ships 20x more](daily/2026/11/2026-11-11-coderabbit-scales-agentic-software-development-and-ships-20x-more.md)
 - [2026-11-10 — Control Room: A central system to track and stop model workloads across our research infrastructure](daily/2026/11/2026-11-10-control-room-a-central-system-to-track-and-stop-model-workloads-across-our.md)
 - [2026-11-09 — Franklin Templeton uses OpenAI to support investment research](daily/2026/11/2026-11-09-franklin-templeton-uses-openai-to-support-investment-research.md)
-- [2026-11-08 — Use decision models with Amazon Bedrock AgentCore Evaluations](daily/2026/11/2026-11-08-use-decision-models-with-amazon-bedrock-agentcore-evaluations.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
