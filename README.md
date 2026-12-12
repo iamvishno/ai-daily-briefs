@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-12 — MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](daily/2026/12/2026-12-12-mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search.md)
 - [2026-12-11 — SPECTER3: Embeddings for scientific search and patent retrieval](daily/2026/12/2026-12-11-specter3-embeddings-for-scientific-search-and-patent-retrieval.md)
 - [2026-12-10 — Optimize biomedical database agents on AgentCore with reinforcement learning](daily/2026/12/2026-12-10-optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning.md)
 - [2026-12-09 — MaxSail: Navigating the Sea of Web Information with Agentic Search](daily/2026/12/2026-12-09-maxsail-navigating-the-sea-of-web-information-with-agentic-search.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-15 — Supporting research on AI and children’s safety](daily/2026/11/2026-11-15-supporting-research-on-ai-and-children-s-safety.md)
 - [2026-11-14 — Spatial Foundry: A Multimodal Dataset for Spatial Intelligence](daily/2026/11/2026-11-14-spatial-foundry-a-multimodal-dataset-for-spatial-intelligence.md)
 - [2026-11-13 — Token Pooling-Aware Training for Multi-Vector Embedding Models](daily/2026/11/2026-11-13-token-pooling-aware-training-for-multi-vector-embedding-models.md)
-- [2026-11-12 — Google Cloud launches Gemini for healthcare.](daily/2026/11/2026-11-12-google-cloud-launches-gemini-for-healthcare.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
