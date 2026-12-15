@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-15 — Ollive AI keeps agents in check with the Decisions API and Codex](daily/2026/12/2026-12-15-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex.md)
 - [2026-12-14 — When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](daily/2026/12/2026-12-14-when-should-a-nova-classifier-abstain-benchmarking-model-uncertainty-against.md)
 - [2026-12-13 — Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](daily/2026/12/2026-12-13-mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models.md)
 - [2026-12-12 — MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](daily/2026/12/2026-12-12-mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-18 — NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0](daily/2026/11/2026-11-18-nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints.md)
 - [2026-11-17 — Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock](daily/2026/11/2026-11-17-cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon.md)
 - [2026-11-16 — LM-SimBench: A Unified Framework, Dataset, and Benchmark for Large Language Model Training Simulation](daily/2026/11/2026-11-16-lm-simbench-a-unified-framework-dataset-and-benchmark-for-large-language-model.md)
-- [2026-11-15 — Supporting research on AI and children’s safety](daily/2026/11/2026-11-15-supporting-research-on-ai-and-children-s-safety.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
