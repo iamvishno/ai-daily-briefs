@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-17 — Research Shaping the Future of AI: Microsoft at NeurIPS 2026](daily/2026/12/2026-12-17-research-shaping-the-future-of-ai-microsoft-at-neurips-2026.md)
 - [2026-12-16 — Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](daily/2026/12/2026-12-16-agentic-intelligence-at-the-edge-lifecycles-orchestration-and-system-level.md)
 - [2026-12-15 — Ollive AI keeps agents in check with the Decisions API and Codex](daily/2026/12/2026-12-15-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex.md)
 - [2026-12-14 — When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](daily/2026/12/2026-12-14-when-should-a-nova-classifier-abstain-benchmarking-model-uncertainty-against.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-20 — Managing frontier AI risk: From training to deployment](daily/2026/11/2026-11-20-managing-frontier-ai-risk-from-training-to-deployment.md)
 - [2026-11-19 — Design responsible AI controls for Amazon Aurora PostgreSQL](daily/2026/11/2026-11-19-design-responsible-ai-controls-for-amazon-aurora-postgresql.md)
 - [2026-11-18 — NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0](daily/2026/11/2026-11-18-nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints.md)
-- [2026-11-17 — Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock](daily/2026/11/2026-11-17-cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
