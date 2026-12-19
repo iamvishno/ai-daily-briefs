@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-19 — Introducing Diffusers.js: local image, video and music generation in your browser](daily/2026/12/2026-12-19-introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser.md)
 - [2026-12-18 — SPECTER3: Embeddings for Scientific Search and Patent Retrieval](daily/2026/12/2026-12-18-specter3-embeddings-for-scientific-search-and-patent-retrieval.md)
 - [2026-12-17 — Research Shaping the Future of AI: Microsoft at NeurIPS 2026](daily/2026/12/2026-12-17-research-shaping-the-future-of-ai-microsoft-at-neurips-2026.md)
 - [2026-12-16 — Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](daily/2026/12/2026-12-16-agentic-intelligence-at-the-edge-lifecycles-orchestration-and-system-level.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-22 — Advancing chip design with OpenAI models](daily/2026/11/2026-11-22-advancing-chip-design-with-openai-models.md)
 - [2026-11-21 — Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle Unsafe Inputs](daily/2026/11/2026-11-21-text-aware-vision-blind-how-multimodal-image-editing-systems-handle-unsafe.md)
 - [2026-11-20 — Managing frontier AI risk: From training to deployment](daily/2026/11/2026-11-20-managing-frontier-ai-risk-from-training-to-deployment.md)
-- [2026-11-19 — Design responsible AI controls for Amazon Aurora PostgreSQL](daily/2026/11/2026-11-19-design-responsible-ai-controls-for-amazon-aurora-postgresql.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
