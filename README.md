@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-21 — Small model edits can remove AI refusal behavior, but a training-based defense persists](daily/2026/12/2026-12-21-small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense.md)
 - [2026-12-20 — Staying in the loop: Measuring human oversight of agent-mediated AI research](daily/2026/12/2026-12-20-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research.md)
 - [2026-12-19 — Introducing Diffusers.js: local image, video and music generation in your browser](daily/2026/12/2026-12-19-introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser.md)
 - [2026-12-18 — SPECTER3: Embeddings for Scientific Search and Patent Retrieval](daily/2026/12/2026-12-18-specter3-embeddings-for-scientific-search-and-patent-retrieval.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-24 — Introducing Tool Retrieval in the Gemini API](daily/2026/11/2026-11-24-introducing-tool-retrieval-in-the-gemini-api.md)
 - [2026-11-23 — Neural Defend ARCAS 290M: A Robust Foundation Model for AI-Generated Audio Detection](daily/2026/11/2026-11-23-neural-defend-arcas-290m-a-robust-foundation-model-for-ai-generated-audio.md)
 - [2026-11-22 — Advancing chip design with OpenAI models](daily/2026/11/2026-11-22-advancing-chip-design-with-openai-models.md)
-- [2026-11-21 — Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle Unsafe Inputs](daily/2026/11/2026-11-21-text-aware-vision-blind-how-multimodal-image-editing-systems-handle-unsafe.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
