@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-24 — Bringing real-time security oversight to AI agents](daily/2026/12/2026-12-24-bringing-real-time-security-oversight-to-ai-agents.md)
 - [2026-12-23 — A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](daily/2026/12/2026-12-23-a-goal-driven-agentic-ai-framework-for-autonomous-partial-wave-analysis.md)
 - [2026-12-22 — Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](daily/2026/12/2026-12-22-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak.md)
 - [2026-12-21 — Small model edits can remove AI refusal behavior, but a training-based defense persists](daily/2026/12/2026-12-21-small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-27 — When Rubrics Do Not Decide: Silent Value Completion in LLM Evaluation](daily/2026/11/2026-11-27-when-rubrics-do-not-decide-silent-value-completion-in-llm-evaluation.md)
 - [2026-11-26 — From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](daily/2026/11/2026-11-26-from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for.md)
 - [2026-11-25 — How to build and maintain an agentic evaluation](daily/2026/11/2026-11-25-how-to-build-and-maintain-an-agentic-evaluation.md)
-- [2026-11-24 — Introducing Tool Retrieval in the Gemini API](daily/2026/11/2026-11-24-introducing-tool-retrieval-in-the-gemini-api.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
