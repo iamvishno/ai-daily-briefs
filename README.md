@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-26 — VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?](daily/2026/12/2026-12-26-videogear-do-video-generation-and-editing-models-obey-the-algebra-of-their.md)
 - [2026-12-25 — Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs](daily/2026/12/2026-12-25-semantically-guided-dynamic-metric-learning-for-zero-shot-urban-traffic-state.md)
 - [2026-12-24 — Bringing real-time security oversight to AI agents](daily/2026/12/2026-12-24-bringing-real-time-security-oversight-to-ai-agents.md)
 - [2026-12-23 — A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](daily/2026/12/2026-12-23-a-goal-driven-agentic-ai-framework-for-autonomous-partial-wave-analysis.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-11-29 — Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability](daily/2026/11/2026-11-29-not-all-interpretation-methods-are-created-equal-tiered-evaluation-of-ai.md)
 - [2026-11-28 — Taking Trainium3 to the Track: Generating Videos with LTX-2.5](daily/2026/11/2026-11-28-taking-trainium3-to-the-track-generating-videos-with-ltx-2-5.md)
 - [2026-11-27 — When Rubrics Do Not Decide: Silent Value Completion in LLM Evaluation](daily/2026/11/2026-11-27-when-rubrics-do-not-decide-silent-value-completion-in-llm-evaluation.md)
-- [2026-11-26 — From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](daily/2026/11/2026-11-26-from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
