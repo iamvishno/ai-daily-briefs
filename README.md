@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-28 — An update on OpenAI’s approach to safety cases](daily/2026/12/2026-12-28-an-update-on-openai-s-approach-to-safety-cases.md)
 - [2026-12-27 — Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](daily/2026/12/2026-12-27-ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure.md)
 - [2026-12-26 — VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?](daily/2026/12/2026-12-26-videogear-do-video-generation-and-editing-models-obey-the-algebra-of-their.md)
 - [2026-12-25 — Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs](daily/2026/12/2026-12-25-semantically-guided-dynamic-metric-learning-for-zero-shot-urban-traffic-state.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-12-01 — Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](daily/2026/12/2026-12-01-introducing-the-amazon-bedrock-trusted-access-api-with-enterprise-frontier.md)
 - [2026-11-30 — A gene informed benchmark for BioScoring of pathology foundation models](daily/2026/11/2026-11-30-a-gene-informed-benchmark-for-bioscoring-of-pathology-foundation-models.md)
 - [2026-11-29 — Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability](daily/2026/11/2026-11-29-not-all-interpretation-methods-are-created-equal-tiered-evaluation-of-ai.md)
-- [2026-11-28 — Taking Trainium3 to the Track: Generating Videos with LTX-2.5](daily/2026/11/2026-11-28-taking-trainium3-to-the-track-generating-videos-with-ltx-2-5.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
