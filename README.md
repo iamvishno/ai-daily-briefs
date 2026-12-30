@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-30 — CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](daily/2026/12/2026-12-30-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)
 - [2026-12-29 — Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](daily/2026/12/2026-12-29-design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon.md)
 - [2026-12-28 — An update on OpenAI’s approach to safety cases](daily/2026/12/2026-12-28-an-update-on-openai-s-approach-to-safety-cases.md)
 - [2026-12-27 — Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](daily/2026/12/2026-12-27-ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-12-03 — How agents are reshaping software engineering](daily/2026/12/2026-12-03-how-agents-are-reshaping-software-engineering.md)
 - [2026-12-02 — Netomi unlocks the agentic web for the enterprise](daily/2026/12/2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise.md)
 - [2026-12-01 — Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](daily/2026/12/2026-12-01-introducing-the-amazon-bedrock-trusted-access-api-with-enterprise-frontier.md)
-- [2026-11-30 — A gene informed benchmark for BioScoring of pathology foundation models](daily/2026/11/2026-11-30-a-gene-informed-benchmark-for-bioscoring-of-pathology-foundation-models.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
