@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-31 — Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](daily/2026/12/2026-12-31-locating-is-not-repairing-a-pre-registered-test-of-targeted-low-rank-edits-in.md)
 - [2026-12-30 — CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](daily/2026/12/2026-12-30-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)
 - [2026-12-29 — Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](daily/2026/12/2026-12-29-design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon.md)
 - [2026-12-28 — An update on OpenAI’s approach to safety cases](daily/2026/12/2026-12-28-an-update-on-openai-s-approach-to-safety-cases.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-12-04 — GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](daily/2026/12/2026-12-04-glance-global-local-alignment-of-neural-and-contextual-embeddings-for-brain.md)
 - [2026-12-03 — How agents are reshaping software engineering](daily/2026/12/2026-12-03-how-agents-are-reshaping-software-engineering.md)
 - [2026-12-02 — Netomi unlocks the agentic web for the enterprise](daily/2026/12/2026-12-02-netomi-unlocks-the-agentic-web-for-the-enterprise.md)
-- [2026-12-01 — Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](daily/2026/12/2026-12-01-introducing-the-amazon-bedrock-trusted-access-api-with-enterprise-frontier.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
