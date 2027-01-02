@@ -7,6 +7,7 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 ## Latest briefs
 
 <!-- DAILY_INDEX_START -->
+- [2027-01-02 — ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality](daily/2027/01/2027-01-02-arisa-adaptive-residual-image-sampling-architecture-for-uav-lidar-point-cloud.md)
 - [2027-01-01 — DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker](daily/2027/01/2027-01-01-dybencheval-a-comprehensive-evaluation-suite-for-measuring-llm-as-dynamic.md)
 - [2026-12-31 — Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](daily/2026/12/2026-12-31-locating-is-not-repairing-a-pre-registered-test-of-targeted-low-rank-edits-in.md)
 - [2026-12-30 — CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](daily/2026/12/2026-12-30-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad.md)
@@ -36,7 +37,6 @@ Each brief starts from a cited primary source. The writing is intentionally shor
 - [2026-12-06 — Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](daily/2026/12/2026-12-06-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated.md)
 - [2026-12-05 — ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](daily/2026/12/2026-12-05-controlearth-controllable-ultra-high-resolution-image-generation-for-earth.md)
 - [2026-12-04 — GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](daily/2026/12/2026-12-04-glance-global-local-alignment-of-neural-and-contextual-embeddings-for-brain.md)
-- [2026-12-03 — How agents are reshaping software engineering](daily/2026/12/2026-12-03-how-agents-are-reshaping-software-engineering.md)
 <!-- DAILY_INDEX_END -->
 
 ## Weekly focus
